@@ -1,5 +1,7 @@
 # Comptage des sélections de rang plein sur 𝔽₂
 
+[Voir le format des entrées et les résultats de référence](https://github.com/zakariagharzouli/full-rank-selections/wiki/Entr%C3%A9es-et-r%C3%A9sultats)
+
 Kit de reproduction de la prépublication v1.1 de Zakaria Gharzouli, Residual Labs. Le problème consiste à choisir un vecteur par groupe et à compter les sélections qui engendrent tout l’espace binaire. Le premier bit du compte se calcule par élimination de Gauss. La prépublication classe la difficulté du deuxième bit.
 
 ## Reproduire le triangle
